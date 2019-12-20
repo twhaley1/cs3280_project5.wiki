@@ -1,0 +1,1 @@
+This is a project from my Systems Programming course. I was tasked with creating a script that scans ports specified by the user and checks if any are listening. This script takes advantage of multiprocessing.
